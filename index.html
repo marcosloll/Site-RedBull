@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Red Bull</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700;900&family=Barlow+Condensed:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- ===== HERO ===== -->
+    <header id="hero">
+      <!-- NAVBAR -->
+      <nav class="nav">
+        <!-- Logo -->
+        <img src="logo-redbull.png" alt="Red Bull" class="nav-logo" />
+
+        <!-- Links desktop -->
+        <ul class="nav-links">
+          <li><a href="#historia">História</a></li>
+          <li><a href="#modalidades">Esporte</a></li>
+          <li><a href="#atletas">Atletas</a></li>
+        </ul>
+
+        <!-- Botão hamburguer (mobile) -->
+        <div class="toggle_btn" id="toggle_btn">
+          <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <!-- Dropdown mobile -->
+        <div class="dropdown_menu" id="dropdown">
+          <li><a href="#historia" onclick="toggleMenu()">História</a></li>
+          <li><a href="#modalidades" onclick="toggleMenu()">Esporte</a></li>
+          <li><a href="#atletas" onclick="toggleMenu()">Atletas</a></li>
+        </div>
+      </nav>
+
+      <!-- Conteúdo do Hero -->
+      <div class="hero-content">
+        <!-- Texto -->
+        <div class="hero-texto">
+          <h1>Red Bull <span>te dá asas.</span></h1>
+          <p>Energia, adrenalina e performance no mais alto nível.</p>
+          <a href="#historia" class="btn-hero">Conheça a história</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ===== CONTADOR DE NÚMEROS ===== -->
+    <div class="numeros">
+      <div class="counter-item">
+        <span class="counter-number" data-target="178">0</span>
+        <span class="counter-label">Países</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-target="4">0</span>
+        <span class="counter-label">Títulos de F1</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-target="1987">0</span>
+        <span class="counter-label">Fundação</span>
+      </div>
+      <div class="counter-item">
+        <span class="counter-number" data-target="600">0</span>
+        <span class="counter-label">Atletas</span>
+      </div>
+    </div>
+
+    <!-- ===== SEÇÃO HISTÓRIA ===== -->
+    <section id="historia">
+      <div class="secao-conteudo">
+        <h2>A <span>História</span></h2>
+        <p>
+          A Red Bull foi fundada em 1987 pelo austríaco Dietrich Mateschitz e
+          pelo tailandês Chaleo Yoovidhya. Inspirada na bebida energética
+          tailandesa Krating Daeng, a marca revolucionou o mercado mundial de
+          bebidas energéticas e se tornou sinônimo de esporte e adrenalina.
+        </p>
+        <p>
+          Hoje, a Red Bull está presente em mais de 178 países, patrocina
+          centenas de atletas e é a maior marca de bebidas energéticas do mundo.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== SEÇÃO MODALIDADES ===== -->
+    <section id="modalidades">
+      <div class="secao-conteudo">
+        <h2>As <span>Modalidades</span></h2>
+
+        <!-- Grid de cards -->
+        <div class="modalidades-grid">
+          <!-- Card F1 -->
+          <div class="modalidade-card">
+            <div class="card-frente">
+              <span class="modalidade-icon">🏎️</span>
+              <h3>Fórmula 1</h3>
+              <p>
+                A Red Bull Racing é uma das equipes mais vitoriosas da história
+                da F1.
+              </p>
+            </div>
+            <div
+              class="card-verso"
+              style="background-image: url(&quot;img-modalidades/f1.jpg&quot;)"
+            ></div>
+          </div>
+
+          <!-- Card Skate -->
+          <div class="modalidade-card">
+            <div class="card-frente">
+              <span class="modalidade-icon">🛹</span>
+              <h3>Skate</h3>
+              <p>
+                Patrocinadora dos maiores skatistas do mundo em competições
+                globais.
+              </p>
+            </div>
+            <div
+              class="card-verso"
+              style="
+                background-image: url(&quot;img-modalidades/skate.jpg&quot;);
+              "
+            ></div>
+          </div>
+
+          <!-- Card Surf -->
+          <div class="modalidade-card">
+            <div class="card-frente">
+              <span class="modalidade-icon">🏄</span>
+              <h3>Surf</h3>
+              <p>Presente nas maiores ondas do planeta com atletas de elite.</p>
+            </div>
+            <div
+              class="card-verso"
+              style="
+                background-image: url(&quot;img-modalidades/surf.jpg&quot;);
+              "
+            ></div>
+          </div>
+
+          <!-- Card Esportes Radicais -->
+          <div class="modalidade-card">
+            <div class="card-frente">
+              <span class="modalidade-icon">🪂</span>
+              <h3>Esportes Radicais</h3>
+              <p>
+                Do salto estratosférico ao wingsuit, a Red Bull está no limite.
+              </p>
+            </div>
+            <div
+              class="card-verso"
+              style="
+                background-image: url(&quot;img-modalidades/radicais.jpg&quot;);
+              "
+            ></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Banner Parallax -->
+      <div class="parallax-banner">
+        <div class="parallax-overlay">
+          <h2>Energia sem limites.</h2>
+          <p>Onde há adrenalina, há Red Bull.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SEÇÃO ATLETAS ===== -->
+    <section id="atletas">
+      <div class="secao-conteudo">
+        <h2>Os <span>Atletas</span></h2>
+
+        <!-- Grid estilo revista -->
+        <div class="atletas-grid">
+          <!-- Card destaque: Verstappen -->
+          <div class="atleta-destaque">
+            <img src="img-atletas/Max..jpg" alt="Max Verstappen" />
+            <div class="atleta-info">
+              <span class="atleta-modalidade">Fórmula 1</span>
+              <h3>Max Verstappen</h3>
+              <p class="atleta-bio-curta">
+                Tetracampeão mundial de F1 pela Red Bull Racing.
+              </p>
+              <p class="atleta-bio-hover">
+                Nascido em 1997 na Bélgica, Max se tornou o piloto mais jovem a
+                marcar pontos na F1. Com a Red Bull Racing conquistou 4 títulos
+                mundiais consecutivos, quebrando recordes históricos da
+                categoria.
+              </p>
+            </div>
+          </div>
+
+          <!-- Cards menores -->
+          <div class="atletas-lista">
+            <!-- Card Medina -->
+            <div class="atleta-card">
+              <img src="img-atletas/medina.jpg" alt="Gabriel Medina" />
+              <div class="atleta-info">
+                <span class="atleta-modalidade">Surf</span>
+                <h3>Gabriel Medina</h3>
+                <p class="atleta-bio-curta">
+                  Tricampeão mundial de surf e um dos maiores ícones do esporte
+                  brasileiro.
+                </p>
+                <p class="atleta-bio-hover">
+                  Nascido em 1993 em Maresias, São Paulo, Medina é o maior
+                  surfista brasileiro de todos os tempos. Tricampeão mundial do
+                  circuito WSL, medalhista olímpico e patrocinado pela Red Bull
+                  desde o início da carreira, revolucionou o surf mundial com
+                  sua técnica agressiva e inovadora.
+                </p>
+              </div>
+            </div>
+
+            <!-- Card Rayssa -->
+            <div class="atleta-card">
+              <img src="img-atletas/leal.jpg" alt="Rayssa Leal" />
+              <div class="atleta-info">
+                <span class="atleta-modalidade">Skate</span>
+                <h3>Rayssa Leal</h3>
+                <p class="atleta-bio-curta">
+                  A Fadinha do skate, medalhista olímpica e fenômeno mundial do
+                  street skate.
+                </p>
+                <p class="atleta-bio-hover">
+                  Nascida em 2008 no Maranhão, Rayssa viralizou aos 7 anos
+                  vestida de fadinha skatando pelas ruas. Prata nas Olimpíadas
+                  de Tóquio 2021 e bronze em Paris 2024, é uma das maiores
+                  atletas brasileiras da atualidade e embaixadora global da Red
+                  Bull.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== RODAPÉ ===== -->
+    <footer id="rodape">
+      <!-- Canvas para partículas -->
+      <canvas id="canvas-rodape"></canvas>
+      <div class="rodape-content">
+        <h1 class="logo-footer">REDBULL</h1>
+        <nav class="modalidades-footer">
+          <a href="#modalidades">Esportes</a>
+          <a href="#atletas">Atletas</a>
+          <a href="#historia">História</a>
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Botão voltar ao topo -->
+    <button
+      id="btn-topo"
+      onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
+    >
+      ↑
+    </button>
+
+    <script src="main.js"></script>
+  </body>
+</html>
